@@ -1,1 +1,1 @@
-Welcome to the taxSun-frontend wiki!
+Welcome to the taxSun wiki!
