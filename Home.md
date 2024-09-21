@@ -1,6 +1,6 @@
 # Welcome to the taxSun!
 
-_taxSun_ is a piece of software that visualizes metagenomes as interactive sunburst diagrams. You may simply use the freely available online version, embed it into a larger project as an npm package, and more - the short tutorials below will show you how.
+_taxSun_ is a piece of software that visualizes metagenomes as interactive sunburst diagrams. You may simply use the freely available online version, embed it into a larger project as an npm package, and more - the short tutorials in this wiki will show you how.
 
 For the metagenomics researcher:
 * Getting started
@@ -11,3 +11,8 @@ For the developer:
 * Architecture and design rationale
 * How to embed
 * How to test
+
+Should you have questions or suggestions (or maybe even positive feedback? 😊), my inbox is open to you: dilara.tsch@gmail.com
+
+Greetings,
+Dilara
