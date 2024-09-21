@@ -4,6 +4,8 @@ Perhaps you are new to _taxSun_, so let us explore all its functionalities in th
 Open [https://taxsun-frontend-production.up.railway.app/](https://taxsun-frontend-production.up.railway.app/) - you'll find that no registration or login are required whatsoever, and a default metagenome is loaded immediately.
 
 ### 2. Hover an element of the plot.
-The element is highlighted. You must see a new section appear left of the plot, displaying details about the taxon that the element represents.
+The element is highlighted. You must see a new section appear left of the plot, displaying details about the taxon that the hovered element represents.
+
+The details include taxon name, rank, and the counts. The **raw count** signifies how many times the taxon's ID has come up in the TSV file. The **unassigned count** include the raw count plus the raw counts of deleted taxa that had the taxon as a direct ancestor. **Total count** includes unassigned count plus the unassigned counts of all subtaxa of the hovered taxon.
 
 ### 3. Click an element of the plot.
