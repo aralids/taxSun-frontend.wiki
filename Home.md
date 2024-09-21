@@ -3,7 +3,7 @@
 _taxSun_ is a piece of software that visualizes metagenomes as interactive sunburst diagrams. You can use the freely available online version, embed it into a larger project as an npm package, and more - the short tutorials in this wiki will show you how.
 
 For the metagenomics researcher:
-* Getting started
+* [[Getting started|getting-started]]
 * How to download and run locally
 * How to do comparative metagenomics with taxSun
 
