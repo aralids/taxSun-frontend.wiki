@@ -4,8 +4,8 @@ _taxSun_ is a piece of software that visualizes metagenomes as interactive sunbu
 
 For the metagenomics researcher:
 * [[Getting started|getting-started]]
-* How to download and run locally
-* How to do comparative metagenomics with taxSun
+* [[How to download and run locally|run-locally]]
+* [[How to do comparative metagenomics with taxSun|compare-metagenomes]]
 
 For the developer:
 * Architecture and design rationale
