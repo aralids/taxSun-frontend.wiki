@@ -1,0 +1,1 @@
+You do not need to understand _taxSun_'s inner workings to set up up to 4 plots on a single page interactively explore them simultaneosly.
