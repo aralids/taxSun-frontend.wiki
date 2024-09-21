@@ -1,0 +1,1 @@
+Occasionally, if your TSV file is too large, standalone taxSun might keep refusing to process your files. In this case, it might be useful to download and run taxSun on your computer as follows.
