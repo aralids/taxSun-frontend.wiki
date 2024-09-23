@@ -13,6 +13,3 @@ For the developer:
 * How to test
 
 Should you have questions or suggestions (or maybe even positive feedback? 😊), my inbox is open to you: dilara.tsch@gmail.com
-
-Greetings,
-Dilara
