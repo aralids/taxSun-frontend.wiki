@@ -9,7 +9,7 @@ For the metagenomics researcher:
 
 For the developer:
 * [[Architecture and design rationale|design-rationale]]
-* [[How to embed|embed]]
-* [[How to test|test]]
+* [[How to embed|embedding]]
+* [[How to test|automated-testing]]
 
 Should you have questions or suggestions (or maybe even positive feedback? 😊), my inbox is open to you: dilara.tsch@gmail.com
