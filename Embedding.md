@@ -6,3 +6,4 @@ A major selling point of taxSun is that you do not need to know anything about i
 
 3. Import taxSun in App.jsx/App.tsx: `import { TaxSun } from "@aralids/react-taxsun"`. Note that, for the minimalistic toolbar of taxSun to render properly, bootstrap should also be installed and imported: `import "bootstrap/dist/css/bootstrap.min.css"`.
 
+4. In the return function of 
