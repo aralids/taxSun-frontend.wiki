@@ -8,8 +8,8 @@ For the metagenomics researcher:
 * [[How to do comparative metagenomics with taxSun|compare-metagenomes]]
 
 For the developer:
-* Architecture and design rationale
-* How to embed
-* How to test
+* [[Architecture and design rationale|architecture-and-design-rationale]]
+* [[How to embed|embed]]
+* [[How to test|test]]
 
 Should you have questions or suggestions (or maybe even positive feedback? 😊), my inbox is open to you: dilara.tsch@gmail.com
