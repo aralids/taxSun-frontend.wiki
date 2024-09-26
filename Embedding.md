@@ -5,5 +5,3 @@ A major selling point of taxSun is that you do not need to know anything about i
 2. Decide what component will contain the taxSun plot - taxSun should have the same direct parent component as the tools it will affect and be affected by. For the rest of this tutorial, it will be assumed that the containing component is App.
 
 3. Import taxSun in App.jsx/App.tsx: `import { TaxSun } from "@aralids/react-taxsun"`. Note that, for the minimalistic toolbar of taxSun to render properly, bootstrap should also be installed and imported: `import "bootstrap/dist/css/bootstrap.min.css"`.
-
-4. In the return function of 
