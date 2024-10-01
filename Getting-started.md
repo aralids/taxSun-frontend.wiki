@@ -3,8 +3,16 @@ Perhaps you are new to _taxSun_, so let us explore all its functionalities in th
 ### 1. Visit the standalone version.
 Open [https://taxsun-frontend-production.up.railway.app/](https://taxsun-frontend-production.up.railway.app/) - you'll find that no registration or login are required whatsoever, and a default metagenome is loaded immediately.
 
+<p align="center">
+<img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-1.png" width="600"/>
+</p>
+
 ### 2. Hover an element of the plot.
 The element is highlighted. You must see a new "Hovering over" section appear left of the plot, displaying details about the taxon that the hovered element represents.
+
+<p align="center">
+<img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-2.png" width="600"/>
+</p>
 
 The details include taxon name, rank, and the counts. The **raw count** signifies how many times the taxon's ID has come up in the TSV file. The **unassigned count** includes the taxon's raw count plus the raw counts of all deleted taxa that had the taxon as a direct ancestor. **Total count** includes unassigned count plus the unassigned counts of all subtaxa of the hovered taxon.
 
