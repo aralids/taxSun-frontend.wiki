@@ -19,4 +19,8 @@ The details include taxon name, rank, and the counts. The **raw count** signifie
 ### 3. Click an element of the plot.
 The plot is now focused on the subset of the data that has the clicked taxon as root. The section "Current root" left of the plot is updated - it contains the new root taxon's name, rank, and counts, but also its ID and a list of all its supertaxa along with how much of them the root taxon makes up.
 
+<p align="center">
+<img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-3.png" width="600"/>
+</p>
+
 ### 4. Zoom out.
