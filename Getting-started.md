@@ -27,9 +27,16 @@ Clicking on _Helotiales_ made it the center of the plot. "Current root" shows it
 
 ### 4. Zoom out.
 Click the white center of the plot - direct ancestor of the current root taxon becomes the new root taxon; we have "zoomed out".
+Clicking the center of the _Helotiales_ plot zoomed out to _Helotiales_'s direct ancestor - _Leotiomycetes_:
 
 <p align="center">
 <img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-4.png" width="600"/>
 </p>
 
-Clicking the center of the _Helotiales_ plot zoomed out to _Helotiales_'s direct ancestor - _Leotyomycetes_.
+The list of ancestors in the "Current root" section are shortcuts to zooming out.
+Clicking "1.74% of root" in the _Leotiomycetes_ plot zooms out to the most general taxon, root, where we started:
+
+<p align="center">
+<img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-1.png" width="600"/>
+</p>
+
