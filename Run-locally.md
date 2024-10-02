@@ -11,10 +11,21 @@ Occasionally, if your TSV file is too large, standalone taxSun might keep refusi
 
 2. Install the virtual environment package by entering `pip install virtualenv` in the terminal.
 
-3. Set up a virtual environment by entering `python -m venv venv` in the terminal.
+3. Set up a virtual environment by entering `python -m venv venv`.
 
 4. Activate the virtual environment by entering `venv\scripts\activate.bat`.
 
-2. Install the frontend requirements by entering `pip install -r requirements.txt` in the terminal.
+2. Install the frontend requirements by entering `pip install -r requirements.txt`.
 
+
+### Running for Windows.
+1. Open a terminal in the taxSun-frontend directory.
+
+2. In this first terminal, enter `npm run dev`.
+
+3. Open a second terminal in the taxSun-backend directory.
+
+4. In this second terminal, activate the virtual environment: `venv\scripts\activate.bat`.
+
+5. Again in the second terminal, enter `python -m flask --app main.py run`.
 
