@@ -24,3 +24,8 @@ The plot is now focused on the subset of the data that has the clicked taxon as 
 </p>
 
 ### 4. Zoom out.
+Click the white center of the plot - direct ancestor of the current root taxon becomes the new root taxon; we have "zoomed out".
+
+<p align="center">
+<img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-4.png" width="600"/>
+</p>
