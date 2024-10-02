@@ -5,6 +5,10 @@ Occasionally, if your TSV file is too large, standalone taxSun might keep refusi
 
 2. Install the frontend requirements by entering `npm install` in the terminal.
 
+3. Open the file _taxSun-frontend/src/App.tsx_ in a code editor. You'll see the following two first lines:
+<p>
+<img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/run-locally-1.png" width="300"/>
+</p>
 
 ### Setting up the backend for Windows (only needs to be done once).
 1. Clone the standalone frontend repository to your machine by choosing a folder, opening a terminal in it, and entering: `git clone https://github.com/aralids/taxSun-backend`. Then enter `cd taxSun-backend`.
