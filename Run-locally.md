@@ -17,19 +17,19 @@ Comment out the first line, and uncomment the second one, like so:
 
 Save the file and close it.
 
-### Setting up the backend for Windows (only needs to be done once).
+### Setting up the backend (only needs to be done once).
 1. Clone the standalone frontend repository to your machine by choosing a folder, opening a terminal in it, and entering: `git clone https://github.com/aralids/taxSun-backend`. Then enter `cd taxSun-backend`.
 
 2. Install the virtual environment package by entering `pip install virtualenv` in the terminal.
 
 3. Set up a virtual environment by entering `python -m venv venv`.
 
-4. Activate the virtual environment by entering `venv\scripts\activate.bat`.
+4. Activate the virtual environment by entering `venv\scripts\activate.bat` (for Windows) or `source env/bin/activate` (for Linux/MacOS).
 
-2. Install the frontend requirements by entering `pip install -r requirements.txt`.
+5. Install the frontend requirements by entering `pip install -r requirements.txt`.
 
 
-### Running on Windows.
+### Running the program.
 1. Open a terminal in the taxSun-frontend directory.
 
 2. In this first terminal, enter `npm run dev`.
@@ -38,7 +38,7 @@ Save the file and close it.
 
 4. In this second terminal, activate the virtual environment: `venv\scripts\activate.bat`.
 
-5. Again in the second terminal, enter `python -m flask --app main.py run`.
+5. Again in the second terminal, enter `python -m flask --app main.py run` (for Windows) or or `source env/bin/activate` (for Linux/MacOS).
 
 6. Visit _localhost:5173_, and you should be able to seamlessly use the version of taxSun that now resides on your machine.
 
