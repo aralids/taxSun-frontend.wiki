@@ -40,3 +40,5 @@ Save the file and close it.
 
 5. Again in the second terminal, enter `python -m flask --app main.py run`.
 
+6. Visit _localhost:5173_, and you should be able to seamlessly use the version of taxSun that now resides on your machine.
+
