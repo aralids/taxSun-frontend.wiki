@@ -29,7 +29,7 @@ Save the file and close it.
 2. Install the frontend requirements by entering `pip install -r requirements.txt`.
 
 
-### Running for Windows.
+### Running on Windows.
 1. Open a terminal in the taxSun-frontend directory.
 
 2. In this first terminal, enter `npm run dev`.
