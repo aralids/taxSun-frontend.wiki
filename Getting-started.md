@@ -23,9 +23,13 @@ The plot is now focused on the subset of the data that has the clicked taxon as 
 <img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-3.png" width="600"/>
 </p>
 
+Clicking on _Helotiales_ made it the center of the plot. "Current root" shows its rank, counts, ID and a list of its supertaxa.
+
 ### 4. Zoom out.
 Click the white center of the plot - direct ancestor of the current root taxon becomes the new root taxon; we have "zoomed out".
 
 <p align="center">
 <img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-4.png" width="600"/>
 </p>
+
+Clicking the center of the _Helotiales_ plot zoomed out to _Helotiales_'s direct ancestor - _Leotyomycetes_.
