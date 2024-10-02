@@ -40,3 +40,9 @@ Clicking "1.74% of root" in the _Leotiomycetes_ plot zooms out to the most gener
 <img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-1.png" width="600"/>
 </p>
 
+### 5. Collapse.
+You see a checkbox right of the plot that says "Collapse". Clicking it removes all "superfluous" taxa, i.e. taxa with unassigned count = 0 and only one direct successor:
+
+<p align="center">
+<img src="https://github.com/aralids/taxSun-frontend/blob/main/wiki_material/getting-started-6.png" width="600"/>
+</p>
